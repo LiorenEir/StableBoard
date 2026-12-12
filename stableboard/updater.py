@@ -17,7 +17,7 @@ from PySide6.QtCore import QThread, Signal
 
 # Change these two values once, before publishing the repository.  Keeping the
 # owner/repository here means the rest of the app never hard-codes a URL.
-GITHUB_OWNER = "Lioren-Eir"
+GITHUB_OWNER = "LiorenEir"
 GITHUB_REPO = "StableBoard"
 PROJECT_URL = f"https://github.com/{GITHUB_OWNER}/{GITHUB_REPO}"
 RELEASES_URL = f"https://api.github.com/repos/{GITHUB_OWNER}/{GITHUB_REPO}/releases/latest"
