@@ -2,6 +2,8 @@
 
 StableBoard 是一款面向 Windows 的本地白板软件，重点适配 Windows 触屏设备，也完整支持鼠标与触控笔。参考 Yiouboard 的底部悬浮工具栏交互，使用 Python + PySide6（Qt）原生绘制，不依赖浏览器内核、不联网。画布初始为黑色，笔初始为白色，专注板书、讲课与草图。
 
+项目主页：<https://github.com/LiorenEir/StableBoard>
+
 ## 直接使用
 
 系统要求：Windows 10 / 11，64 位。无需安装 Python、Qt 或其他运行库。

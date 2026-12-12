@@ -7,11 +7,11 @@
 打开 `stableboard/updater.py`，把顶部改成你自己的 GitHub 用户名和仓库名：
 
 ```python
-GITHUB_OWNER = "Lioren-Eir"
+GITHUB_OWNER = "LiorenEir"
 GITHUB_REPO = "StableBoard"
 ```
 
-`PROJECT_URL` 和 `RELEASES_URL` 会由这两个值自动拼出。若你的仓库地址不是 `https://github.com/Lioren-Eir/StableBoard`，只改这两行即可。之后“关于”和“项目主页”也会显示这个地址。
+`PROJECT_URL` 和 `RELEASES_URL` 会由这两个值自动拼出。当前项目地址是 `https://github.com/LiorenEir/StableBoard`；如果以后改仓库名，只改这两行即可。之后“关于”和“项目主页”也会显示这个地址。
 
 ## 1. 首次上传源码
 
@@ -22,7 +22,7 @@ git init
 git add .
 git commit -m "StableBoard 1.1.0"
 git branch -M main
-git remote add origin https://github.com/<你的用户名>/StableBoard.git
+git remote add origin https://github.com/LiorenEir/StableBoard.git
 git push -u origin main
 ```
 
