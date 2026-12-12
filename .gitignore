@@ -1,0 +1,12 @@
+.venv/
+.tmp/
+__pycache__/
+*.pyc
+build/
+dist/
+dist-portable/
+dist-uninstaller/
+shots/
+assets/StableBoardUninstall.exe
+*.spec.bak
+error.log
